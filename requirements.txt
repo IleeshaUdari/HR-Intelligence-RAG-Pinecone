@@ -1,20 +1,13 @@
 python-dotenv
 requests
-
 langchain
-langchain-core
 langchain-openai
-langchain-ollama
 langchain-community
-langchain-tavily
-langchain-text-splitters
-
-langchain-pinecone
-
-sentence-transformers
-
 fastapi
 uvicorn
-
-pypdf
+pydantic
+langchain-text-splitters
+langchain-ollama
+langchain-core
+pinecone>=6,<8
 
